@@ -1,0 +1,7 @@
+*.bam
+*.bai
+*.sam
+*.fa
+*.fa.*
+*.fasta
+.DS_Store
